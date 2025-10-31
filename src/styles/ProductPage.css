@@ -1,0 +1,159 @@
+.product-page {
+  padding: 20px;
+  background-color: #e2e8f0;
+}
+.product-page-h2 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  color: #020817;
+  font-family: "Lato";
+  margin-top: unset;
+  margin-bottom: 31px;
+}
+.serach-product {
+  cursor: pointer;
+  border: 1px solid #9095a680;
+  background-color: #fff;
+  font-family: "Lato";
+  font-weight: 400;
+  font-size: 14px;
+  color: #64748b;
+  line-height: 100%;
+  letter-spacing: -0.24px;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  gap: 10px;
+  width: 20%;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 30px;
+}
+.search-input {
+  border: none;
+  outline: none;
+  font-family: "Lato";
+}
+.main-content {
+  display: flex;
+  gap: 20px;
+}
+
+.split-view .product-card {
+  width: 80%;
+}
+
+.product-card {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  transition: width 0.3s ease-in-out;
+}
+.d-flex {
+  display: flex;
+  flex-direction: column;
+  gap: 200px;
+}
+.added-product {
+  background: white;
+  border-radius: 12px;
+  padding: 16px 12px;
+  height: fit-content;
+}
+
+.checkout-btn {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  color: #fff;
+  line-height: 100%;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(270deg, #6c5dd3 40%, #bfa6ff 100%);
+  padding: 13px 130px;
+}
+
+@media (max-width: 1380px) {
+  .serach-product {
+    width: 25%;
+  }
+}
+
+@media (max-width: 1280px) {
+  .main-content {
+    gap: 15px;
+  }
+  .serach-product {
+    width: 28%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .product-page {
+    padding: 15px;
+  }
+
+  .main-content {
+    flex-direction: column;
+  }
+
+  .serach-product {
+    width: 40%;
+  }
+
+  .added-product {
+    width: 92%;
+    margin-top: 20px;
+  }
+  .checkout-btn {
+    width: 100%;
+    padding: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .serach-product {
+    width: 60%;
+  }
+  .product-page-h2 {
+    font-size: 22px;
+  }
+  .product-card {
+    justify-content: center;
+  }
+  .checkout-btn {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-page {
+    padding: 12px;
+  }
+  .serach-product {
+    width: 90%;
+    padding: 12px;
+  }
+  .product-page-h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  .product-card {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 321px) {
+  .serach-product {
+    width: 90%;
+    padding: 10px;
+    font-size: 12px;
+    gap: 6px;
+  }
+  .checkout-btn {
+    font-size: 14px;
+    padding: 12px;
+  }
+}

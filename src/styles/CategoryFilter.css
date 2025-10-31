@@ -1,0 +1,71 @@
+.category-grid {
+  display: flex;
+  gap: 14px;
+}
+.category-grid button {
+  border: 1px solid #000000;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-family: "Lato";
+}
+
+.category-grid button:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+@media (max-width: 1380px) {
+  .category-grid button {
+    font-size: 15px;
+    padding: 9px 18px;
+  }
+}
+
+@media (max-width: 1280px) {
+  .category-grid {
+    gap: 12px;
+  }
+  .category-grid button {
+    font-size: 14px;
+    padding: 9px 16px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .category-grid {
+    justify-content: center;
+  }
+  .category-grid button {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .category-grid {
+    gap: 10px;
+  }
+  .category-grid button {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-grid {
+    gap: 8px;
+  }
+  .category-grid button {
+    padding: 7px 10px;
+    font-size: 12px;
+    border-radius: 16px;
+  }
+}
+
+@media (max-width: 321px) {
+  .category-grid button {
+    padding: 6px 8px;
+    font-size: 11px;
+    border-radius: 14px;
+  }
+}
